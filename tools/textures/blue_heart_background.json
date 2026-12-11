@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "kind": "grid",
+  "palette": {
+    ".": null,
+    "a": "000000",
+    "b": "1B2547"
+  },
+  "rows": [
+    "..aa.aa..",
+    ".abbabba.",
+    "abbbbbbba",
+    "abbbbbbba",
+    "abbbbbbba",
+    ".abbbbba.",
+    "..abbba..",
+    "...aba...",
+    "....a...."
+  ]
+}

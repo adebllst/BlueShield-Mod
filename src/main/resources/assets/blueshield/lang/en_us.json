@@ -1,0 +1,5 @@
+{
+  "effect.blueshield.shield_regeneration": "Shield Regeneration",
+  "effect.blueshield.shield_boost": "Shield Boost",
+  "blueshield.hud.shield": "Shield: %s / %s"
+}
