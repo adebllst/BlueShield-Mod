@@ -1,0 +1,5 @@
+{
+  "effect.blueshield.shield_regeneration": "护盾恢复",
+  "effect.blueshield.shield_boost": "护盾提升",
+  "blueshield.hud.shield": "护盾：%s / %s"
+}

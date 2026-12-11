@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "kind": "grid",
+  "palette": {
+    ".": null,
+    "a": "091436",
+    "b": "122E92",
+    "c": "1A44C8",
+    "d": "2166FF",
+    "e": "3E58D8",
+    "f": "C2DAFF"
+  },
+  "rows": [
+    "..................",
+    "......bbb....baa..",
+    ".....bddeb..beeca.",
+    "....bdffdebbeddeca",
+    "....bdffddddddeeca",
+    "....bbbedebaedecca",
+    "....bdebebecaccca.",
+    "...bdfdebedecacba.",
+    "..bbeaaddddeeaba..",
+    ".bdeaecaedeecaa...",
+    "bdfddeecaeccaa....",
+    "bddddeeeaccaa.....",
+    "beddeeecabaa......",
+    ".bceeecaba........",
+    "..bceca.a.........",
+    "...bca............",
+    "....a.............",
+    ".................."
+  ]
+}
